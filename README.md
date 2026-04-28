@@ -17,6 +17,7 @@ Optimized meta tags for all pages of [cryptopulse.top](https://www.cryptopulse.t
 | `whitepaper.html` | `/whitepaper` |
 | `serve.html` | `/serve` |
 | `trademark.html` | `/trademark` |
+| `image-alt-text.html` | `/whitepaper` & `/trademark` 图片 alt 文本 |
 
 ## What's Included
 
