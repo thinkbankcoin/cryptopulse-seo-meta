@@ -12,6 +12,11 @@ Optimized meta tags for all pages of [cryptopulse.top](https://www.cryptopulse.t
 | `about.html` | `/about` |
 | `contact.html` | `/contact` |
 | `privacy.html` | `/privacy` |
+| `download.html` | `/download` |
+| `about-us.html` | `/about-us` |
+| `whitepaper.html` | `/whitepaper` |
+| `serve.html` | `/serve` |
+| `trademark.html` | `/trademark` |
 
 ## What's Included
 
